@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <style>
+      .brand-title { font-family: 'Lora', 'Georgia', 'Times New Roman', serif; font-weight: 800; font-size: 34px; fill: #000000; letter-spacing: 0.05em; }
+      .brand-sub { font-family: 'Lora', 'Georgia', 'Times New Roman', serif; font-weight: 500; font-size: 14.5px; fill: #111111; letter-spacing: 0.46em; }
+      .brand-web { font-family: 'Lora', 'Georgia', 'Times New Roman', serif; font-weight: 400; font-size: 16px; fill: #111111; letter-spacing: 0.04em; }
+    </style>
+  </defs>
+  <!-- Emblem Mark -->
+  <g transform="translate(50, 20)">
+    <!-- Outer Triangle with rounded corners -->
+    <path d="M 150 25 
+             L 262 225 
+             A 18 18 0 0 1 246 243 
+             L 54 243 
+             A 18 18 0 0 1 38 225 
+             L 150 25 Z" 
+          fill="none" 
+          stroke="#0D7A53" 
+          stroke-width="28" 
+          stroke-linejoin="round" 
+          stroke-linecap="round" />
+          
+    <!-- Inner Crossbar and Diagonal Stem -->
+    <path d="M 218 150 
+             L 138 150 
+             L 100 216" 
+          fill="none" 
+          stroke="#0D7A53" 
+          stroke-width="28" 
+          stroke-linejoin="round" 
+          stroke-linecap="square" />
+  </g>
+  <!-- Text Lockup -->
+  <text x="200" y="330" text-anchor="middle" class="brand-title">ALPHA CARE</text>
+  <text x="200" y="360" text-anchor="middle" class="brand-sub">E N T E R P R I S E S</text>
+  <text x="200" y="392" text-anchor="middle" class="brand-web">www.alphacareenterprise.com</text>
+</svg>

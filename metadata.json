@@ -1,0 +1,6 @@
+{
+  "name": "AlphaCare - Veterinary & Poultry Pharma",
+  "description": "Institutional veterinary pharmaceutical dispensary, clinical guides, cold-chain poultry medicine and avian healthcare platform in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
