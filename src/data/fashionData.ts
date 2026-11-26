@@ -21,9 +21,13 @@ export interface FashionProduct {
   careDetails: string[];
 }
 
-export const LAMA_HERO_IMAGE = '/src/assets/images/lama_luxury_fashion_hero_1790541751150.jpg';
-export const LAMA_WOMAN_IMAGE = '/src/assets/images/lama_woman_collection_1790541763658.jpg';
-export const LAMA_MAN_IMAGE = '/src/assets/images/lama_man_collection_1790541776934.jpg';
+import lamaFashionHeroImg from '../assets/images/lama_luxury_fashion_hero_1790541751150.jpg';
+import lamaWomanImg from '../assets/images/lama_woman_collection_1790541763658.jpg';
+import lamaManImg from '../assets/images/lama_man_collection_1790541776934.jpg';
+
+export const LAMA_HERO_IMAGE = lamaFashionHeroImg;
+export const LAMA_WOMAN_IMAGE = lamaWomanImg;
+export const LAMA_MAN_IMAGE = lamaManImg;
 
 export const FASHION_CATEGORIES = [
   'WOMAN',

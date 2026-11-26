@@ -1,7 +1,18 @@
 import { Product } from '../types/pharmacy';
 
-export const HERO_IMAGE = '/src/assets/images/lama_poultry_hero_1790540863328.jpg';
-export const LAMA_HERO_IMAGE = '/src/assets/images/lama_poultry_hero_1790540863328.jpg';
+import lamaPoultryHeroImg from '../assets/images/lama_poultry_hero_1790540863328.jpg';
+import gsyRdAmbroxImg from '../assets/images/gsy_rd_ambrox_1790593552108.jpg';
+import gsyAntiRdImg from '../assets/images/gsy_anti_rd_1790593567088.jpg';
+import gsyLiverGuardImg from '../assets/images/gsy_liver_guard_1790593585683.jpg';
+import gsyCalciumRollingImg from '../assets/images/gsy_calcium_rolling_1790593598502.jpg';
+import gsyComplexEnzymeImg from '../assets/images/gsy_complex_enzyme_1790593616315.jpg';
+import gsyAminoAc26Img from '../assets/images/gsy_amino_ac26_1790593630433.jpg';
+import gsyCPlusImg from '../assets/images/gsy_c_plus_1790593644940.jpg';
+import gsyElectrosImg from '../assets/images/gsy_electros_1790593657807.jpg';
+import gsyDis15PlusImg from '../assets/images/gsy_dis_15_plus_1790593673127.jpg';
+
+export const HERO_IMAGE = lamaPoultryHeroImg;
+export const LAMA_HERO_IMAGE = lamaPoultryHeroImg;
 
 export interface PoultryCondition {
   id: string;
@@ -58,7 +69,7 @@ export const LAMA_FEATURED_CATEGORIES = [
     categoryName: 'Respiratory Solutions',
     itemCount: '2 Formulations',
     badge: 'Clinical Grade',
-    image: '/src/assets/images/gsy_rd_ambrox_1790593552108.jpg',
+    image: gsyRdAmbroxImg,
   },
   {
     id: 'antibiotics',
@@ -67,7 +78,7 @@ export const LAMA_FEATURED_CATEGORIES = [
     categoryName: 'Antibiotics & Anti-Infectives',
     itemCount: '1 Formulation',
     badge: 'High Efficacy',
-    image: '/src/assets/images/gsy_anti_rd_1790593567088.jpg',
+    image: gsyAntiRdImg,
   },
   {
     id: 'supplements',
@@ -76,7 +87,7 @@ export const LAMA_FEATURED_CATEGORIES = [
     categoryName: 'Vitamins & Performance',
     itemCount: '3 Formulations',
     badge: 'Flock Vitality',
-    image: '/src/assets/images/gsy_amino_ac26_1790593630433.jpg',
+    image: gsyAminoAc26Img,
   },
   {
     id: 'biosecurity',
@@ -85,7 +96,7 @@ export const LAMA_FEATURED_CATEGORIES = [
     categoryName: 'Biosecurity & Disinfectants',
     itemCount: '1 Formulation',
     badge: 'Virucidal Shield',
-    image: '/src/assets/images/gsy_dis_15_plus_1790593673127.jpg',
+    image: gsyDis15PlusImg,
   }
 ];
 
@@ -142,7 +153,7 @@ export const PRODUCTS: Product[] = [
       { format: '1000ml', label: '1,000ml Dispenser Bottle', price: 2850, originalPrice: 3200, badge: 'Standard Pack' },
       { format: '5 Litre', label: '5 Litres Farm Can', price: 13200, originalPrice: 14800, badge: 'Commercial Pack' }
     ],
-    image: '/src/assets/images/gsy_rd_ambrox_1790593552108.jpg',
+    image: gsyRdAmbroxImg,
     pharmacologicalDynamics: [
       {
         title: 'Secretolytic Mucus Clearance',
@@ -213,7 +224,7 @@ export const PRODUCTS: Product[] = [
       { format: '1000ml', label: '1,000ml Standard Bottle', price: 3200, originalPrice: 3600, badge: 'Popular' },
       { format: '5 Litre', label: '5 Litres Farm Can', price: 14800, originalPrice: 16500, badge: 'Commercial Tub' }
     ],
-    image: '/src/assets/images/gsy_anti_rd_1790593567088.jpg',
+    image: gsyAntiRdImg,
     pharmacologicalDynamics: [
       {
         title: 'Bacterial Membrane Disruption',
@@ -284,7 +295,7 @@ export const PRODUCTS: Product[] = [
       { format: '1000ml', label: '1,000ml Bottle', price: 2950, originalPrice: 3350, badge: 'Standard Pack' },
       { format: '5 Litre', label: '5 Litres Farm Can', price: 13800, originalPrice: 15500, badge: 'Value Pack' }
     ],
-    image: '/src/assets/images/gsy_liver_guard_1790593585683.jpg',
+    image: gsyLiverGuardImg,
     pharmacologicalDynamics: [
       {
         title: 'Hepatocyte Membrane Stabilization',
@@ -355,7 +366,7 @@ export const PRODUCTS: Product[] = [
       { format: '1000ml', label: '1,000ml Standard Bottle', price: 2400, originalPrice: 2750, badge: 'Best Seller' },
       { format: '5 Litre', label: '5 Litres Farm Can', price: 11000, originalPrice: 12500, badge: 'Farm Pack' }
     ],
-    image: '/src/assets/images/gsy_calcium_rolling_1790593598502.jpg',
+    image: gsyCalciumRollingImg,
     pharmacologicalDynamics: [
       {
         title: 'Shell Gland Transport Stimulator',
@@ -426,7 +437,7 @@ export const PRODUCTS: Product[] = [
       { format: '1kg Pack', label: '1kg Foil Pack', price: 3450, originalPrice: 3900, badge: 'Standard Pack' },
       { format: '5kg Drum', label: '5kg Commercial Drum', price: 16000, originalPrice: 18000, badge: 'Commercial Tub' }
     ],
-    image: '/src/assets/images/gsy_complex_enzyme_1790593616315.jpg',
+    image: gsyComplexEnzymeImg,
     pharmacologicalDynamics: [
       {
         title: 'NSP Matrix Degradation',
@@ -498,7 +509,7 @@ export const PRODUCTS: Product[] = [
       { format: '1000ml', label: '1,000ml Standard Bottle', price: 3600, originalPrice: 4100, badge: 'Flock Vitality' },
       { format: '5 Litre', label: '5 Litres Commercial Jug', price: 16800, originalPrice: 19000, badge: 'Farm Saver' }
     ],
-    image: '/src/assets/images/gsy_amino_ac26_1790593630433.jpg',
+    image: gsyAminoAc26Img,
     pharmacologicalDynamics: [
       {
         title: 'L-Form Free Amino Acid Assimilation',
@@ -571,7 +582,7 @@ export const PRODUCTS: Product[] = [
       { format: '1kg Tub', label: '1kg Sealed Pack', price: 2100, originalPrice: 2450, badge: 'Standard Pack' },
       { format: '5kg Tub', label: '5kg Commercial Tub', price: 9500, originalPrice: 11000, badge: 'Farm Tub' }
     ],
-    image: '/src/assets/images/gsy_c_plus_1790593644940.jpg',
+    image: gsyCPlusImg,
     pharmacologicalDynamics: [
       {
         title: 'Adrenal Corticosterone Suppression',
@@ -644,7 +655,7 @@ export const PRODUCTS: Product[] = [
       { format: '1000ml', label: '1,000ml Dispenser Pack', price: 1850, originalPrice: 2150, badge: 'Standard Unit' },
       { format: '5 Litre', label: '5 Litres Farm Can', price: 8400, originalPrice: 9600, badge: 'Bulk Farm' }
     ],
-    image: '/src/assets/images/gsy_electros_1790593657807.jpg',
+    image: gsyElectrosImg,
     pharmacologicalDynamics: [
       {
         title: 'Sodium-Potassium ATPase Restoration',
@@ -715,7 +726,7 @@ export const PRODUCTS: Product[] = [
       { format: '5 Litre Can', label: '5 Litres Standard Can', price: 5200, originalPrice: 5800, badge: 'Standard Can' },
       { format: '20L Drum', label: '20 Litres Commercial Drum', price: 19500, originalPrice: 22000, badge: 'Hazmat Drum' }
     ],
-    image: '/src/assets/images/gsy_dis_15_plus_1790593673127.jpg',
+    image: gsyDis15PlusImg,
     pharmacologicalDynamics: [
       {
         title: 'Viral Capsid Protein Cross-Linking',
